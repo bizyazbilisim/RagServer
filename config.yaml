@@ -1,0 +1,15 @@
+# Embedding Models Configuration
+models:
+  english:
+    path: models/english
+    name: all-MiniLM-L6-v2
+    dimension: 384
+  turkish:
+    path: models/turkish
+    name: bert-base-turkish-cased-mean-nli-stsb-tr
+    dimension: 768
+
+# DuckDB Configuration
+database:
+  path: db/rag_vectors.duckdb
+  vector_extension: true
